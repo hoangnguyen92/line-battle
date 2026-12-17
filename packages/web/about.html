@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Line Battle: free 1v1 block battle game in your browser</title>
+    <meta name="description" content="Line Battle is a free 1v1 falling-block battle game that runs in your browser. How it works, how attacks are counted, game modes and FAQ. No ads, no sign-up." />
+    <link rel="canonical" href="https://linebattle.net/about.html" />
+    <meta name="theme-color" content="#0e0f16" />
+    <meta property="og:title" content="About Line Battle" />
+    <meta property="og:description" content="A free 1v1 falling-block battle game in your browser. No ads, no sign-up." />
+    <meta property="og:url" content="https://linebattle.net/about.html" />
+    <meta property="og:image" content="https://linebattle.net/og-image.jpg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- Cloudflare Web Analytics: page views only, no cookies. -->
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cb22949778d54198a8287752a66c1dd9"}'></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Line Battle free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every mode is free to play in the browser. There are no ads and you do not need an account to play." } },
+        { "@type": "Question", "name": "Do I need to download or sign up?", "acceptedAnswer": { "@type": "Answer", "text": "No. Open linebattle.net and press Play now. An account is only needed for Ranked and to keep your rating." } },
+        { "@type": "Question", "name": "Can I play on a phone or tablet?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Phones and tablets get touch buttons; computers use the keyboard." } },
+        { "@type": "Question", "name": "Can I play against a friend?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose Play with a friend, create a room and send its code to your friend." } },
+        { "@type": "Question", "name": "How do I win?", "acceptedAnswer": { "@type": "Answer", "text": "Clear lines to send garbage rows to your opponent. When their board fills up and the next piece has no room, they are knocked out. Matches are first to 2 rounds." } }
+      ]
+    }
+    </script>
+    <style>
+      :root { color-scheme: dark; --bg: #0e0f16; --panel: #171a26; --text: #e8e9f2; --muted: #a3a7c0; --accent: #8b7bff; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+      main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+      h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+      h2 { font-size: 22px; margin: 36px 0 8px; }
+      h3 { font-size: 17px; margin: 20px 0 4px; }
+      p, li { color: var(--text); }
+      .lead { color: var(--muted); font-size: 18px; margin: 0 0 20px; }
+      a { color: var(--accent); }
+      .play { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 28px; border-radius: 999px; }
+      table { border-collapse: collapse; width: 100%; max-width: 420px; background: var(--panel); border-radius: 8px; overflow: hidden; }
+      th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #262a3d; }
+      th { color: var(--muted); font-weight: 600; }
+      footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Line Battle</h1>
+      <p class="lead">A free 1v1 falling-block battle game that runs in your browser. Clear lines, build combos and bury your opponent. No ads. No sign-up. Just the battle.</p>
+      <p><a class="play" href="/">Play now</a></p>
+
+      <h2>What it is</h2>
+      <p>Line Battle is a competitive block-stacking game for two players. Pieces fall into your board; complete a full row and it clears. In a match, every clear sends rows of garbage to your opponent's board, and bigger clears, combos and T-spins send more. Push your opponent's stack to the top and they are knocked out.</p>
+      <p>It is made by one independent developer and plays on desktop, tablet and phone, in English and Vietnamese. You can play a bot straight away, play real players online, or send a room code to a friend.</p>
+
+      <h2>Game modes</h2>
+      <ul>
+        <li><strong>Play now:</strong> one tap starts a match against a bot.</li>
+        <li><strong>Versus bot:</strong> 5 levels, from Beginner to Expert.</li>
+        <li><strong>Gauntlet:</strong> beat all 5 bots in a row; one lost match ends the run.</li>
+        <li><strong>Quick match:</strong> play a real person online.</li>
+        <li><strong>Ranked:</strong> online matches that move your rating (needs a free account).</li>
+        <li><strong>Play with a friend:</strong> create a room and share its code.</li>
+        <li><strong>40 Lines Sprint:</strong> solo race to clear 40 lines as fast as you can.</li>
+      </ul>
+      <p>Every versus match is first to 2 rounds.</p>
+
+      <h2>How attacks work</h2>
+      <table>
+        <thead><tr><th>Clear</th><th>Garbage sent</th></tr></thead>
+        <tbody>
+          <tr><td>Single (1 line)</td><td>0</td></tr>
+          <tr><td>Double (2 lines)</td><td>1</td></tr>
+          <tr><td>Triple (3 lines)</td><td>2</td></tr>
+          <tr><td>Quad (4 lines)</td><td>4</td></tr>
+          <tr><td>T-spin double</td><td>4</td></tr>
+          <tr><td>Perfect clear (empty board)</td><td>+10</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Back-to-back:</strong> a Quad or T-spin right after another one sends 1 extra line.</li>
+        <li><strong>Combo:</strong> clearing lines with piece after piece adds more each time.</li>
+        <li><strong>Cancelling:</strong> your clears cancel garbage that is coming at you first; the rest goes to your opponent.</li>
+        <li><strong>Garbage rows:</strong> each one has exactly one hole, so you can dig back down.</li>
+        <li><strong>Hold:</strong> save a piece for later, for example the long bar for a Quad.</li>
+      </ul>
+      <p>Every attack also drops something on the other player's character: an apple for 1 line, up to a car for 10 or more.</p>
+
+      <h2>FAQ</h2>
+      <h3>Is Line Battle free?</h3>
+      <p>Yes. Every mode is free to play in the browser. There are no ads and you do not need an account to play.</p>
+      <h3>Do I need to download or sign up?</h3>
+      <p>No. Open linebattle.net and press Play now. An account is only needed for Ranked and to keep your rating.</p>
+      <h3>Can I play on a phone or tablet?</h3>
+      <p>Yes. Phones and tablets get touch buttons; computers use the keyboard.</p>
+      <h3>Can I play against a friend?</h3>
+      <p>Yes. Choose Play with a friend, create a room and send its code to your friend.</p>
+      <h3>How do I win?</h3>
+      <p>Clear lines to send garbage rows to your opponent. When their board fills up and the next piece has no room, they are knocked out.</p>
+
+      <h2 lang="vi">Tiếng Việt</h2>
+      <p lang="vi">Line Battle là game xếp khối đối kháng 1v1 miễn phí, chơi ngay trên trình duyệt. Xóa hàng, nối combo, gửi rác để chôn vùi đối thủ. Đấu với máy 5 cấp, đấu online với người thật, hoặc tạo phòng rủ bạn bè. Không quảng cáo. Không cần đăng ký. Chỉ có trận đấu.</p>
+
+      <footer>
+        <p><a href="/">Play Line Battle</a> · <a href="https://linebattle.itch.io/line-battle">itch.io</a> · <a href="https://www.youtube.com/channel/UCuYgPIiX0QVkCCNxlzxm1vQ">YouTube</a> · <a href="https://www.tiktok.com/@linebattleofficial">TikTok</a> · <a href="https://www.facebook.com/profile.php?id=61595836654267">Facebook</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
