@@ -1,0 +1,8 @@
+# Search engines and AI assistants are welcome to read the game and its About page.
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /matchmake/
+
+Sitemap: https://linebattle.net/sitemap.xml
